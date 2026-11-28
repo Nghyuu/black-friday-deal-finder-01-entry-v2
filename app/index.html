@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="83 real Black Friday and Cyber Monday deals, each checked at its store or in a deals source that names the store. Search and filter by category, store, discount and verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand"><a href="#/">DealHound</a> <span class="tagline">Black Friday 2026 deal finder</span></p>
+    <p class="intro">83 real deals, checked 9–28 Nov 2026 at the store or in a deals source that names the store. Every card shows the sale price, the usual price, the discount, the store link, when it was checked, and whether it is really a deal.</p>
+  </div>
+</header>
+<section class="filters wrap" aria-label="Search and filters">
+  <div class="filter-row">
+    <label>Search <input id="search" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;Dyson&rdquo;, &ldquo;LEGO&rdquo;&hellip;" autocomplete="off"></label>
+    <label>Category
+      <select id="category"><option value="all">All categories</option></select>
+    </label>
+    <label>Store
+      <select id="store"><option value="all">All stores</option></select>
+    </label>
+    <label>Discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Verdict
+      <select id="signal">
+        <option value="all">Any verdict</option>
+        <option value="new-low">New low</option>
+        <option value="strong">Strong price</option>
+        <option value="routine">Routine sale</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort">
+        <option value="signal">Best verdict first</option>
+        <option value="pct">Biggest discount</option>
+        <option value="saved">Biggest saving</option>
+        <option value="price">Lowest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+    <button id="clear-filters" type="button">Clear filters</button>
+  </div>
+  <p id="count-line" class="count-line" aria-live="polite"></p>
+</section>
+<main id="app" class="wrap"></main>
+<footer class="wrap">
+  <h2>How these deals were checked</h2>
+  <p>Each deal was read from the store's own page or from a deals source that names the store, between 9 and 28 November 2026. The card names the source and the date it was checked, and links to both the source article and the product at the store. The discount is always computed from the two prices shown, so the % can never disagree with them.</p>
+  <p><strong>Verdicts:</strong> <em>New low</em> means the lowest price the source had ever tracked for that product. <em>Strong price</em> means a deep cut on a current model. <em>Routine sale</em> means a small cut, or the price the product often sells at. Where a store quotes a &ldquo;comp. value&rdquo; instead of a former price, the card says so — go by the sale price alone.</p>
+  <p>Sale windows run through Cyber Monday, 30 November 2026. Prices move fast in sale week: always check the price at the store before you pay. DealHound is an independent finder and is not affiliated with any store named here.</p>
+</footer>
+</body>
+</html>
